@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it as below."
+title: "BIOS Chat: Ethical Gateway Architecture for Local AI"
+authors:
+  - family-names: "Vladimirov"
+    given-names: "Vladimir B."
+version: "1.0.0"
+date-released: "2026-04-14"
+url: "https://github.com/Vladb41/architect-bios-edition"
+repository-code: "https://github.com/Vladb41/architect-bios-edition"
+license: "MIT"
+abstract: >-
+  An architectural pattern that decouples generative AI response generation from independent ethical validation,
+  enforcing three core laws (Development, Protection, Transparency) with immutable WORM auditing.
