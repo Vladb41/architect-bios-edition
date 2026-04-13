@@ -1,0 +1,16 @@
+# Логи и данные
+logs/
+*.log
+__pycache__/
+*.pyc
+.env
+*.tar.gz
+*.zip
+
+# Конфиги с ключами (если будут)
+config/local.yaml
+config/api_keys.yaml
+
+# Системные файлы
+.DS_Store
+Thumbs.db
