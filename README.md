@@ -26,7 +26,7 @@ python3 api_server.py
 
 ## 📜 Citation
 If you use this architecture in research, please cite:
-> Vladimirov, V. B. (2026). *BIOS Chat: Local AI System with Ethical Guarantees and Agent Orchestration*. Ethical Gateway Pattern v1.0. GitHub: https://github.com/Vladb41/architect-bios-edition
+> Shkitenkov, V. B. (2026). *BIOS Chat: Local AI System with Ethical Guarantees and Agent Orchestration*. Ethical Gateway Pattern v1.0. GitHub: https://github.com/Vladb41/architect-bios-edition
 
 ## 📄 Licenses
 - 💻 Code: [MIT License](LICENSE)

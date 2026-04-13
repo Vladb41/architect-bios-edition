@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this software in your research, please cite it as below."
 title: "BIOS Chat: Ethical Gateway Architecture for Local AI"
 authors:
-  - family-names: "Vladimirov"
+  - family-names: "Shkitenkov"
     given-names: "Vladimir B."
 version: "1.0.0"
 date-released: "2026-04-14"
